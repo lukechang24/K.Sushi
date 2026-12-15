@@ -4,10 +4,9 @@ import * as S from "./homepage.styles"
 const Homepage = ({ menuRef, deliveryRef, scrollToCorrectHeight }) => {
 	return (
 		<S.HomepageSection>
-			{/* <S.Banner>
-				On Thanksgiving Day (November 26th), we will accept takeout pickups
-				until 12:00 PM. We will be closed for the remainder of the day.
-			</S.Banner> */}
+			<S.Banner>
+				On Christmas Day (December 25th), we will accept takeout pickups until 11:00 AM, then close for the rest of the day. Order ahead to reserve your pickup time. Call us at (562) 926-6556 to order.
+			</S.Banner>
 
 			<S.HeroContent>
 				<S.HomepageTagline>
